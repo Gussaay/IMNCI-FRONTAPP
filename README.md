@@ -4,7 +4,7 @@
 
    - **Technology stack**: Java,Spring boot,Spring JPA, Hibernate, Angular 13 Framework, HTML/CSS, and TypeScript.
    - **Status**: This project is in pilot development phase.
-   - **Links Staging instances**: https://emcare.argusoft.com
+   
 # Components in Project:
 
 - **emcare-android**: An android native application built with the help of Google's FHIR SDK.  [(README.md)](/emcare-android/README.md)
@@ -58,7 +58,7 @@ By installing and/or using Em Care, you (the “Licensee”) enter into an agree
   - Kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed; and
   - Processed in a manner that ensures appropriate security of the personal data.
   
-  **5.2** In this regard, WHO will comply with its personal data protection framework, which comprises, inter alia, the WHO Personal Data Protection Policy and the UN Personal Data Protection and Privacy Principles. See: https://archives.un.org/sites/archives.un.org/files/_un-principles-on-personal-data- protection-privacy-hlcm-2018.pdf 
+  **5.2** In this regard, WHO will comply with its personal data protection framework, which comprises, inter alia, the WHO Personal Data Protection Policy and the UN Personal Data Protection and Privacy Principles. See: https://archives.un.org/sites/archives.un.org/files/_un-principles-on-personal-data-protection-privacy-hlcm-2018.pdf 
 
   ### 6. Disclaimers by WHO 
 

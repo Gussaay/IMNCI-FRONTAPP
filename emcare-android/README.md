@@ -13,8 +13,16 @@
 
 ## **Android FHIR**
 ### Setting up Android FHIR Local Build
-1. Download latest local build by going to the [(Actions)](https://github.com/parthfloyd/android-fhir/actions) page & clicking on the latest successful build.
+1. Download latest local build by going to the [(Actions)](https://github.com/ppanchal-argus/android-fhir/actions) page & clicking on the latest successful build.
 2. In the build page, go to the Artifacts section and download the *maven-repository* and extract it in any folder.
+3. If any build is not available on Actions tab then you can checkout repository and follow the steps below to generate *maven-repository* :
+   Create maven-repository folder somewhere
+   (i)./gradlew build --scan --stacktrace *OR* ./gradlew build -x test
+   (ii)./gradlew publishToMavenLocal
+   (iii)Go to home directory using 'cd'
+   (iv)cd .m2
+   (v)xdg-open . (This will open file explorer)
+   (vi)Copy com folder and paste in maven-repository
 
 ***
 
